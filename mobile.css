@@ -1,4 +1,4 @@
-@media only screen and (max-width: 450px) {
+@media only screen and (max-width: 500px) {
     .sidebar-btn {
         display: block;
         padding: 20px;
@@ -31,9 +31,96 @@
         align-items: center;
 
     }
-q   .sidebar-footer {
+   .sidebar-footer {
         display: none;
     }
-
-
+    .intro-wrapper {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+        border-bottom: 1px solid #ccc;
+    }
+    .intro , .intro-continued , .intro4 {
+        max-width: 100%;
+    }
+    .intro-wrapper1 ,
+    .intro-wrapper2 ,
+    .intro-wrapper4  {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        border: 1px solid #ccc;
+    }
+    .intro-continued1 ,.intro-continued2 ,.intro-continued4{
+        max-width: 100%;
+        border: none;
+    }
+    .intro3 {
+        display: flex;
+        flex-direction: column;
+    }
+    .khanh , .quockhanh  {
+        flex : 1 ; 
+        max-width: 100% ;
+        font-size: 20px;
+        width: 100%;
+    }
+    .sample-grid {
+        padding-top: 90px; 
+        display: grid;
+        grid-template-columns: 1fr ;
+    }
+    .text {
+        padding-top: 35px ;
+    }
+    .logo-boy {
+        width: 100% ;
+        display: flex;
+        flex-direction: column;
+    }
+    .Incorrect {
+        display: flex;
+        flex-direction: column;
+        width: 100% ;
+    }
+    .con {
+        width: 100% ;
+    }
+    .colorcha {
+        width: 100% ;
+        display: flex ; 
+        flex-direction:  column;
+    }
+    .logo1 {
+        width: 100% ;
+        display: flex;
+    }
+    .color {
+        width: 100% ;
+        display: flex ; 
+    }
+    .color2 {
+        width: 100% ;
+        padding: 0px;
+    }
+    .mau {
+        width: 100% ;
+        display: flex ; 
+        flex-direction: column;
+        align-items: center;
+        gap: 10px ;
+    }
+    .mau1 div ,
+    .mau2 div ,
+    .mau3 div ,
+    .mau4 div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .box-img04total {
+        display: flex ;
+        flex-direction: column;
+    }
 }
