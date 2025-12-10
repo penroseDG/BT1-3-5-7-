@@ -39,6 +39,7 @@
     padding: 10px;
 }
 
+
 .sidebar ul {
     list-style: none;
     padding: 20px 60px 20px 30px;
@@ -74,6 +75,24 @@
 
 }
 
+.intro p {
+    font-size: 20px;
+    padding: 10px;
+     text-shadow: 0px 3px 6px rgba(0,0,0,0.45);
+        color: black;
+        font-weight: 800;
+
+}
+
+.intro-continued p {
+    font-size: 36px;
+    padding: 10px;
+     font-weight: 700;
+        font-size: 30px;
+         color: #555555; 
+  
+        text-shadow: 0px 2px 4px rgba(0,0,0,0.25); 
+}
 .intro,
 .intro-continued {
     flex: 1;
@@ -231,6 +250,8 @@
 .sample-grid {
     display: flex;
     flex: 1;
+    width: 100%;
+    margin-top: 30px;
 }
 
 .intro-continued4 p {
@@ -239,15 +260,19 @@
 }
 
 .sample {
-    flex: 1;
-    max-width: 25%;
-    padding-bottom: 60px;
-    padding: 60px;
+    flex: 1 1 auto;
+    margin: 20px;
+
 }
 
 .text {
-    padding: 20px 60px 10px 60px;
-    font-size: 24px;
+    top: -30px;
+    left: 20px;
+    font-size: 30px;
+    font-weight: 600;
+    color: #2a2927; 
+    margin-bottom: 12px;
+    position: absolute;
 }
 
 .text2 {
@@ -467,42 +492,19 @@
 .mau4 div {
     background-color: rgb(177, 197, 255);
 }
-.gradient_palette {
-    margin-left: 70px;
+.gradient_palette { 
+    margin-top: 45px;
+    margin-left: 50px;
   
 }
 .box-img04total{
     margin-top: 30px;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px ;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, auto);  
+    gap: 20px;
 }
 .img_box1 img{
-    width: 450px;
+ width: 450px;
 }
 
-.typography {
-    border-top: 1px solid #c7c5c5;
-    padding-top: 60px;
-}
-.details_05{
-    display: flex;
-    position: relative;
-}
-.details_text05 {
-    position: absolute;
-    right: 0  ;
-    width: 50%;
-    font-size: 16px;
-    line-height: 1.6;
-    color: #333;
-    padding: 0 60px 60px 30px;
-}
-.name-section05 {
-    top : 20px ; 
-    position: absolute;
-    font-size: 55px;
-    font-weight: 300;
-    padding: 50px 60px 20px 30px;
-    font-family: Arial, Helvetica, sans-serif;
-}
